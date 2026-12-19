@@ -1,0 +1,484 @@
+<?xml version='1.0' encoding='GB2312'?> 
+<head>
+	<wave id='1'>
+		<hp value='10'/>
+		<speed value='4'/>
+		<cost value='1'/>
+		<damage value='1'/>
+		<fly value='false'/>
+		<attType value='1'/>
+		<boss value='false'/>
+		<guard value='5'/>
+		<num value='15'/>
+	</wave>
+	<wave id='2'>
+		<hp value='21'/>
+		<speed value='4'/>
+		<cost value='1'/>
+		<damage value='1'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='5'/>
+		<num value='15'/>
+	</wave>
+	<wave id='3'>
+		<hp value='40'/>
+		<speed value='4'/>
+		<cost value='1'/>
+		<damage value='1'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='5'/>
+		<num value='15'/>
+	</wave>
+	<wave id='4'>
+		<hp value='65'/>
+		<speed value='4'/>
+		<cost value='1'/>
+		<damage value='1'/>
+		<fly value='true'/>
+		<boss value='false'/>
+		<guard value='5'/>
+		<num value='15'/>
+	</wave>
+	<wave id='5'>
+		<hp value='95'/>
+		<speed value='4'/>
+		<cost value='2'/>
+		<damage value='2'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='5'/>
+		<num value='15'/>
+	</wave>
+	<wave id='6'>
+		<hp value='140'/>
+		<speed value='4'/>
+		<cost value='2'/>
+		<damage value='2'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='6'/>
+		<num value='15'/>
+	</wave>
+	<wave id='7'>
+		<hp value='190'/>
+		<speed value='4'/>
+		<cost value='2'/>
+		<damage value='2'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='6'/>
+		<num value='15'/>
+	</wave>
+	<wave id='8'>
+		<hp value='240'/>
+		<speed value='4'/>
+		<cost value='2'/>
+		<damage value='2'/>
+		<fly value='true'/>
+		<boss value='false'/>
+		<guard value='6'/>
+		<num value='15'/>
+	</wave>
+	<wave id='9'>
+		<hp value='340'/>
+		<speed value='4'/>
+		<cost value='3'/>
+		<damage value='3'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='6'/>
+		<num value='15'/>
+	</wave>
+	<wave id='10'>
+		<hp value='440'/>
+		<speed value='4'/>
+		<cost value='3'/>
+		<damage value='3'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='6'/>
+		<num value='15'/>
+	</wave>
+	<wave id='11'>
+		<hp value='540'/>
+		<speed value='4'/>
+		<cost value='3'/>
+		<damage value='3'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='6'/>
+		<num value='15'/>
+	</wave>
+	<wave id='12'>
+		<hp value='600'/>
+		<speed value='4'/>
+		<cost value='3'/>
+		<damage value='3'/>
+		<fly value='true'/>
+		<boss value='false'/>
+		<guard value='6'/>
+		<num value='15'/>
+	</wave>
+	<wave id='13'>
+		<hp value='710'/>
+		<speed value='4'/>
+		<cost value='4'/>
+		<damage value='4'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='7'/>
+		<num value='15'/>
+	</wave>
+	<wave id='14'>
+		<hp value='830'/>
+		<speed value='4'/>
+		<cost value='4'/>
+		<damage value='4'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='7'/>
+		<num value='15'/>
+	</wave>
+	<wave id='15'>
+		<hp value='950'/>
+		<speed value='4'/>
+		<cost value='4'/>
+		<damage value='4'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='7'/>
+		<num value='15'/>
+	</wave>
+	<wave id='16'>
+		<hp value='10000'/>
+		<speed value='5'/>
+		<cost value='150'/>
+		<damage value='0'/>
+		<fly value='false'/>
+		<boss value='true'/>
+		<guard value='7'/>
+		<num value='1'/>
+	</wave>
+	<wave id='17'>
+		<hp value='1850'/>
+		<speed value='4'/>
+		<cost value='5'/>
+		<damage value='5'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='7'/>
+		<num value='15'/>
+	</wave>
+	<wave id='18'>
+		<hp value='2150'/>
+		<speed value='4'/>
+		<cost value='5'/>
+		<damage value='5'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='7'/>
+		<num value='15'/>
+	</wave>
+	<wave id='19'>
+		<hp value='2450'/>
+		<speed value='4'/>
+		<cost value='5'/>
+		<damage value='5'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='7'/>
+		<num value='15'/>
+	</wave>
+	<wave id='20'>
+		<hp value='2200'/>
+		<speed value='4'/>
+		<cost value='5'/>
+		<damage value='5'/>
+		<fly value='true'/>
+		<boss value='false'/>
+		<guard value='7'/>
+		<num value='15'/>
+	</wave>
+	<wave id='21'>
+		<hp value='2600'/>
+		<speed value='4'/>
+		<cost value='6'/>
+		<damage value='6'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='7'/>
+		<num value='15'/>
+	</wave>
+	<wave id='22'>
+		<hp value='3000'/>
+		<speed value='4'/>
+		<cost value='6'/>
+		<damage value='6'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='7'/>
+		<num value='15'/>
+	</wave>
+	<wave id='23'>
+		<hp value='3600'/>
+		<speed value='4'/>
+		<cost value='6'/>
+		<damage value='6'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='8'/>
+		<num value='15'/>
+	</wave>
+	<wave id='24'>
+		<hp value='3200'/>
+		<speed value='4'/>
+		<cost value='6'/>
+		<damage value='6'/>
+		<fly value='true'/>
+		<boss value='false'/>
+		<guard value='8'/>
+		<num value='15'/>
+	</wave>
+	<wave id='25'>
+		<hp value='4000'/>
+		<speed value='4'/>
+		<cost value='7'/>
+		<damage value='7'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='8'/>
+		<num value='15'/>
+	</wave>
+	<wave id='26'>
+		<hp value='5000'/>
+		<speed value='4'/>
+		<cost value='7'/>
+		<damage value='7'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='8'/>
+		<num value='15'/>
+	</wave>
+	<wave id='27'>
+		<hp value='6000'/>
+		<speed value='4'/>
+		<cost value='7'/>
+		<damage value='7'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='8'/>
+		<num value='15'/>
+	</wave>
+	<wave id='28'>
+		<hp value='6500'/>
+		<speed value='4'/>
+		<cost value='7'/>
+		<damage value='7'/>
+		<fly value='true'/>
+		<boss value='false'/>
+		<guard value='8'/>
+		<num value='15'/>
+	</wave>
+	<wave id='29'>
+		<hp value='7000'/>
+		<speed value='4'/>
+		<cost value='8'/>
+		<damage value='8'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='8'/>
+		<num value='15'/>
+	</wave>
+	<wave id='30'>
+		<hp value='6600'/>
+		<speed value='4'/>
+		<cost value='8'/>
+		<damage value='8'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='8'/>
+		<num value='15'/>
+	</wave>
+	<wave id='31'>
+		<hp value='9000'/>
+		<speed value='4'/>
+		<cost value='8'/>
+		<damage value='8'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='8'/>
+		<num value='15'/>
+	</wave>
+	<wave id='32'>
+		<hp value='80000'/>
+		<speed value='5'/>
+		<cost value='350'/>
+		<damage value='0'/>
+		<fly value='false'/>
+		<boss value='true'/>
+		<guard value='9'/>
+		<num value='1'/>
+	</wave>
+	<wave id='33'>
+		<hp value='12000'/>
+		<speed value='4'/>
+		<cost value='9'/>
+		<damage value='9'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='9'/>
+		<num value='15'/>
+	</wave>
+	<wave id='34'>
+		<hp value='14000'/>
+		<speed value='4'/>
+		<cost value='9'/>
+		<damage value='9'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='9'/>
+		<num value='15'/>
+	</wave>
+	<wave id='35'>
+		<hp value='16000'/>
+		<speed value='4'/>
+		<cost value='9'/>
+		<damage value='9'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='9'/>
+		<num value='15'/>
+	</wave>
+	<wave id='36'>
+		<hp value='15000'/>
+		<speed value='4'/>
+		<cost value='9'/>
+		<damage value='9'/>
+		<fly value='true'/>
+		<boss value='false'/>
+		<guard value='9'/>
+		<num value='15'/>
+	</wave>
+	<wave id='37'>
+		<hp value='17000'/>
+		<speed value='4'/>
+		<cost value='10'/>
+		<damage value='10'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='9'/>
+		<num value='15'/>
+	</wave>
+	<wave id='38'>
+		<hp value='18000'/>
+		<speed value='4'/>
+		<cost value='10'/>
+		<damage value='10'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='9'/>
+		<num value='15'/>
+	</wave>
+	<wave id='39'>
+		<hp value='21000'/>
+		<speed value='4'/>
+		<cost value='10'/>
+		<damage value='10'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='9'/>
+		<num value='15'/>
+	</wave>
+	<wave id='40'>
+		<hp value='20000'/>
+		<speed value='4'/>
+		<cost value='10'/>
+		<damage value='10'/>
+		<fly value='true'/>
+		<boss value='false'/>
+		<guard value='12'/>
+		<num value='15'/>
+	</wave>
+	<wave id='41'>
+		<hp value='28000'/>
+		<speed value='4'/>
+		<cost value='11'/>
+		<damage value='11'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='12'/>
+		<num value='15'/>
+	</wave>
+	<wave id='42'>
+		<hp value='32000'/>
+		<speed value='4'/>
+		<cost value='11'/>
+		<damage value='11'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='12'/>
+		<num value='15'/>
+	</wave>
+	<wave id='43'>
+		<hp value='35000'/>
+		<speed value='4'/>
+		<cost value='11'/>
+		<damage value='11'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='12'/>
+		<num value='15'/>
+	</wave>
+	<wave id='44'>
+		<hp value='38000'/>
+		<speed value='4'/>
+		<cost value='11'/>
+		<damage value='11'/>
+		<fly value='true'/>
+		<boss value='false'/>
+		<guard value='12'/>
+		<num value='15'/>
+	</wave>
+	<wave id='45'>
+		<hp value='41000'/>
+		<speed value='4'/>
+		<cost value='12'/>
+		<damage value='12'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='12'/>
+		<num value='15'/>
+	</wave>
+	<wave id='46'>
+		<hp value='45000'/>
+		<speed value='4'/>
+		<cost value='12'/>
+		<damage value='12'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='14'/>
+		<num value='15'/>
+	</wave>
+	<wave id='47'>
+		<hp value='50000'/>
+		<speed value='4'/>
+		<cost value='12'/>
+		<damage value='12'/>
+		<fly value='false'/>
+		<boss value='false'/>
+		<guard value='14'/>
+		<num value='15'/>
+	</wave>
+	<wave id='48'>
+		<hp value='400000'/>
+		<speed value='5'/>
+		<cost value='500'/>
+		<damage value='0'/>
+		<fly value='false'/>
+		<boss value='true'/>
+		<guard value='16'/>
+		<num value='1'/>
+	</wave>
+</head>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='GB2312'?> 
+<head>
+	<info gridWidth='40' eachRoundBuildTowerNum='5' gameWidth='640' gameHeight='400' initMoney='20' initLife='40'/>
+	<pathPoint>
+		<point x='100' y='-40'/>
+		<point x='100' y='260'/>
+		<point x='460' y='260'/>
+		<point x='460' y='60'/>
+		<point x='260' y='60'/>
+		<point x='260' y='340'/>
+		<point x='660' y='340'/>
+	</pathPoint>
+	<disabled>
+		<point x='580' y='380'/>
+		<point x='620' y='380'/>
+		<point x='620' y='20'/>
+		<point x='620' y='60'/>
+		<point x='620' y='100'/>
+		<point x='580' y='20'/>
+		<point x='580' y='60'/>
+		<point x='580' y='100'/>
+		<point x='540' y='20'/>
+		<point x='540' y='60'/>
+		<point x='540' y='100'/>
+		<point x='20' y='60'/>
+		<point x='20' y='380'/>
+		<point x='60' y='380'/>
+	</disabled>
+</head>

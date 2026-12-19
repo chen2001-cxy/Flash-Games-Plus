@@ -1,0 +1,74 @@
+[
+  {
+    "name": "星猫大富翁",
+    "tag": "棋盘策略",
+    "color": "#FFCD70",
+    "desc": "四档 AI 难度、双 AI 联盟挑战与本机通关榜。",
+    "tip": "F2 调速    F4 榜单    F5 翻页",
+    "entry": "游戏文件/play.swf",
+    "files": [
+      "游戏文件/files.xml",
+      "游戏文件/star1.swf",
+      "游戏文件/star2.swf",
+      "游戏文件/star3.swf",
+      "游戏文件/star4.swf",
+      "游戏文件/star5.swf",
+      "游戏文件/star6.swf",
+      "游戏文件/star7.swf",
+      "游戏文件/star8.swf",
+      "游戏文件/star9.swf",
+      "游戏文件/star10.swf",
+      "游戏文件/star11.swf",
+      "游戏文件/star12.swf"
+    ]
+  },
+  {
+    "name": "新传动勇士终极版",
+    "tag": "动作冒险",
+    "work": "游戏文件",
+    "color": "#7DE3CC",
+    "desc": "保留职业过场，支持四个可命名的本地存档位。",
+    "tip": "主城 → 保存游戏雕像 → 选择存档位",
+    "entry": "游戏文件/game-save-fixed.swf",
+    "files": [
+      "游戏文件/fighter.swf",
+      "游戏文件/fighterm.swf",
+      "游戏文件/fightermop.swf",
+      "游戏文件/fighterop.swf",
+      "游戏文件/gunner.swf",
+      "游戏文件/gunnerop.swf",
+      "游戏文件/gunnerw.swf",
+      "游戏文件/gunnerwop.swf",
+      "游戏文件/magaop.swf",
+      "游戏文件/mage.swf",
+      "游戏文件/opening-comics/comic-0.swf",
+      "游戏文件/opening-comics/comic-1.swf",
+      "游戏文件/opening-comics/comic-2.swf",
+      "游戏文件/opening-comics/comic-3.swf",
+      "游戏文件/opening-comics/comic-4.swf",
+      "游戏文件/opening-comics/comic-5.swf",
+      "游戏文件/opening-comics/comic-6.swf",
+      "游戏文件/opening-comics/comic-7.swf",
+      "游戏文件/pets.swf",
+      "游戏文件/priest.swf",
+      "游戏文件/priestop.swf",
+      "游戏文件/swordman.swf",
+      "游戏文件/swordmanop.swf",
+      "游戏文件/thief.swf",
+      "游戏文件/thiefop.swf"
+    ]
+  },
+  {
+    "name": "DNF塔防",
+    "tag": "策略塔防",
+    "color": "#ABAFFF",
+    "desc": "普通、困难各保留前十名，通关后记住困难模式解锁状态。",
+    "tip": "F2 查看成绩    不支持战斗中途读档",
+    "entry": "start.swf",
+    "files": [
+      "xml/Common.xml",
+      "xml/Enemy.xml",
+      "xml/Tower.xml"
+    ]
+  }
+]

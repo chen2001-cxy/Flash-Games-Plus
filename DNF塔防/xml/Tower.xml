@@ -1,0 +1,411 @@
+<?xml version='1.0' encoding='GB2312'?> 
+<head>
+	<type name='normal'>
+		<type_int value='TYPE_T'/>
+		<dis value='120' add='10'/>
+		<speed value='10'/>
+		<type value='T'/>
+		<att value='4' add='12'/>
+		<attNum value='4'/>
+		<interval value='0.8'/>
+		<attType value='0'/>
+		<name value='男枪手'/>
+		<bulletType value='1'>
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='normal'>
+		<type_int value='TYPE_S'/>
+		<dis value='100' add='10'/>
+		<speed value='10'/><!--子弹速度(间隔,毫秒)-->
+		<type value='S'/>
+		<att value='6' add='12'/>
+		<special>
+			<slow useLevel='1'>
+				<effect value='0.25' add='0'/><!--10%减速,每升级一级增加10%-->
+				<time value='2' add='0'/><!--持续5秒-->
+			</slow>
+		</special>
+		<attType value='0'/><!--攻击种类,0:都有,1:对空,2:对地-->
+		<attNum value='1'/>
+		<interval value='0.8'/>
+		<name value='圣职者'/>
+		<bulletType value='2'>
+			<bulletAttType value='3'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='normal'>
+		<type_int value='TYPE_D'/>
+		<dis value='100' add='10'/>
+		<speed value='10'/>
+		<type value='D'/>
+		<att value='6' add='15'/>
+		<attNum value='1'/>
+		<interval value='1'/>
+		<special>
+			<crit useLevel='1'>
+				<posibility value='0.25' add='0.05'/><!--25%,每升级一级增加10%-->
+				<multiple value='2' add='1'/><!--2倍暴击,每升级一级增加1倍-->
+			</crit>
+		</special>
+		<bulletType value='1'><!--子弹显示类型,对应lib中的导出链接-->
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发(不带溅射效果,溅射无效)-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+		<attType value='2'/><!--攻击类型,0:对空对地,1:对空,2:对地-->
+		<name value='女法师'/>
+	</type>
+	<type name='normal'>
+		<type_int value='TYPE_O'/>
+		<dis value='100' add='10'/>
+		<speed value='10'/>
+		<type value='O'/>
+		<att value='11' add='20'/>
+		<attNum value='1'/>
+		<interval value='1.2'/>
+		<attType value='0'/>
+		<name value='女牧师'/>
+		<special>
+			<ring useLevel="1" distance="90"><!--光环-->
+				<interval value="1" add="0"/>
+				<attSpeedUp value="0.15" add="0"/><!--增加攻击速度-->
+			</ring>
+		</special>
+		<bulletType value='1'>
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='normal'>
+		<type_int value='TYPE_R'/>
+		<dis value='100' add='10'/>
+		<speed value='15'/>
+		<type value='R'/>
+		<att value='7' add='15'/>
+		<attNum value='1'/>
+		<interval value='1'/>
+		<special>
+			<fire useLevel='1'>
+				<effect value='2' add='5'/><!--每秒造成2点伤害-->
+				<time value='5' add='1'/><!--持续5秒-->
+			</fire>
+		</special>
+		<attType value='0'/>
+		<name value='鬼剑士'/>
+		<bulletType value='2'>
+			<bulletAttType value='3'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发(不带溅射效果,溅射无效)-->
+			<disAtt value='30' add='10'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='normal'>
+		<type_int value='TYPE_E'/>
+		<dis value='120' add='10'/>
+		<speed value='10'/>
+		<type value='E'/>
+		<att value='7' add='15'/>
+		<attNum value='1'/>
+		<interval value='0.9'/>
+		<attType value='0'/>
+		<name value='格斗家'/>
+		<special>
+			<slow useLevel="1">
+				<effect value="0.1" add="0"/><!--10%减速,每升级一级增加10%-->
+				<time value="4" add="0"/>
+			</slow>
+			<fire useLevel="1"><!--从第一级就有这个效果-->
+				<effect value="1" add="5"/><!--每秒造成2点伤害-->
+				<time value="4" add="0"/>
+			</fire>
+		</special>
+		<bulletType value='1'>
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='normal'>
+		<type_int value='TYPE_Q'/>
+		<dis value='80' add='10'/>
+		<speed value='10'/>
+		<type value='Q'/>
+		<att value='3' add='8'/>
+		<attNum value='1'/>
+		<interval value='0.3'/>
+		<attType value='0'/>
+		<name value='盗贼'/>
+		<bulletType value='1'>
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='normal'>
+		<type_int value='TYPE_A'/>
+		<dis value='100' add='10'/>
+		<speed value='10'/>
+		<type value='A'/>
+		<att value='14' add='30'/>
+		<attNum value='1'/>
+		<interval value='0.7'/>
+		<attType value='1'/>
+		<name value='女枪手'/>
+		<bulletType value='1'>
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='special'>
+		<type_int value='GQ'/>
+		<dis value='100' add='10'/>
+		<speed value='40'/>
+		<type value='GQ'/>
+		<att value='30' add='100'/>
+		<attNum value='1'/>
+		<interval value='0.9'/>
+		<name value='鬼泣'/>
+		<special>
+			<slow useLevel='2'>
+				<effect value='0.2' add='0.05'/><!--10%减速,每升级一级增加10%-->
+				<time value='2' add='0'/><!--持续时间,每升一级所增加的时间-->
+			</slow>
+		</special>
+		<attType value='0'/>
+		<bulletType value='4'>
+			<bulletAttType value='3'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='20' add='10'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='special'>
+		<type_int value='MY'/>
+		<dis value='130' add='10'/>
+		<speed value='20'/>
+		<type value='MY'/>
+		<att value='8' add='40'/>
+		<attNum value='4'/>
+		<interval value='0.5'/>
+		<name value='漫游枪手'/>
+		<attType value='0'/>
+		<bulletType value='12'>
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='special'>
+		<type_int value='JB'/>
+		<dis value='130' add='10'/>
+		<speed value='30'/>
+		<type value='JB'/>
+		<att value='0' add='0'/>
+		<attNum value='0'/>
+		<interval value='1'/>
+		<name value='街霸'/>
+		<special>
+			<ring useLevel='1' distance="150"><!--光环伤害-->
+				<interval value='1' add='0'/>
+				<damage value='60' add='60'/>
+			</ring>
+		</special>
+		<attType value='0'/>
+		<bulletType value='1'>
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='special'>
+		<type_int value='QM'/>
+		<dis value='130' add='5'/>
+		<speed value='30'/>
+		<type value='QM'/>
+		<att value='45' add='90'/>
+		<attNum value='1'/>
+		<interval value='0.5'/>
+		<name value='驱魔师'/>
+		<attType value='0'/>
+		<special>
+			<slow useLevel='1'>
+				<effect value='0.2' add='0.05'/><!--10%减速,每升级一级增加10%-->
+				<time value='2' add='0'/><!--持续时间,每升一级所增加的时间-->
+			</slow>
+			<crit useLevel='3'>
+				<posibility value='0.1' add='0.05'/><!--25%,每升级一级增加10%-->
+				<multiple value='3' add='0'/><!--2倍暴击,每升级一级增加1倍-->
+			</crit>
+			<stop useLevel='3'><!--晕眩概率-->
+				<posibility value='0.12' add='0'/><!--25%,每升级一级增加10%-->
+				<time value='1' add='0'/><!--持续时间,每升一级所增加的时间-->
+			</stop>
+		</special>
+		<bulletType value='4'>
+			<bulletAttType value='3'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='special'>
+		<type_int value='QP'/>
+		<dis value='150' add='10'/>
+		<speed value='30'/>
+		<type value='QP'/>
+		<att value='300' add='300'/>
+		<attNum value='1'/>
+		<interval value='0.8'/>
+		<name value='枪炮师'/>
+		<attType value='1'/>
+		<special>
+			<reduceGuard useLevel="1">
+				<effect value="8" add="0"/><!--减少护甲2点,每一极提升一点-->
+				<time value="5" add="0"/><!--持续5秒-->
+			</reduceGuard>
+		</special>
+		<bulletType value='11'>
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='special'>
+		<type_int value='QG'/>
+		<dis value='130' add='5'/>
+		<speed value='30'/>
+		<type value='QG'/>
+		<att value='140' add='120'/>
+		<attNum value='1'/>
+		<interval value='1.2'/>
+		<name value='气功师'/>
+		<special>
+			<stop useLevel='1'><!--晕眩概率-->
+				<posibility value='0.1' add='0'/><!--25%,每升级一级增加10%-->
+				<time value='1' add='0'/><!--持续时间,每升一级所增加的时间-->
+			</stop>
+			<ring useLevel="1" distance="120"><!--光环-->
+				<interval value="1" add="0"/>
+				<fireUp value="0.15" add="0.05"/><!--增加攻击力-->
+			</ring>
+		</special>
+		<attType value='0'/>
+		<bulletType value='11'>
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='special'>
+		<type_int value='AXL'/>
+		<dis value='130' add='10'/>
+		<speed value='10'/>
+		<type value='AXL'/>
+		<att value='55' add='125'/>
+		<attNum value='1'/>
+		<interval value='0.7'/>
+		<name value='阿修罗'/>
+		<special>
+			<slow useLevel='1'>
+				<effect value='0.2' add='0.1'/><!--10%减速,每升级一级增加10%-->
+				<time value='2' add='0'/><!--持续时间,每升一级所增加的时间-->
+			</slow>
+		</special>
+		<attType value='0'/>
+		<bulletType value='4'>
+			<bulletAttType value='3'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='30' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='special'>
+		<type_int value='KZS'/>
+		<dis value='130' add='10'/>
+		<speed value='20'/>
+		<type value='KZS'/>
+		<att value='250' add='250'/>
+		<attNum value='1'/>
+		<interval value='0.5'/>
+		<name value='狂战士'/>
+		<special>
+			<ring useLevel='1' distance="100"><!--光环伤害-->
+				<interval value='1' add='0'/>
+				<damage value='150' add='150'/>
+			</ring>
+			<crit useLevel='1'>
+				<posibility value='0.1' add='0'/>
+				<multiple value='2' add='0'/>
+			</crit>
+		</special>
+		<attType value='0'/>
+		<bulletType value='2'>
+			<bulletAttType value='3'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='special'>
+		<type_int value='LQ'/>
+		<dis value='130' add='5'/>
+		<speed value='15'/>
+		<type value='LQ'/>
+		<att value='20' add='25'/>
+		<attNum value='1'/>
+		<interval value='0.5'/>
+		<name value='蓝拳圣使'/>
+		<special>
+			<ring useLevel='1' distance="150"><!--光环伤害-->
+				<interval value='1' add='0'/>
+				<damage value='400' add='400'/>
+				<attSpeedUp value="0.25" add="0"/><!--增加攻击速度-->
+			</ring>
+			<reduceGuard useLevel='1'>
+				<effect value='12' add='1'/><!--减少护甲2点,每一极提升一点-->
+				<time value='3' add='0'/><!--持续5秒-->
+			</reduceGuard>
+		</special>
+		<attType value='0'/>
+		<bulletType value='12'>
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='special'>
+		<type_int value='JX'/>
+		<dis value='130' add='5'/>
+		<speed value='15'/>
+		<type value='JX'/>
+		<att value='250' add='280'/>
+		<attNum value='1'/>
+		<interval value='0.75'/>
+		<name value='机械师'/>
+		<special>
+			<crit useLevel='1'>
+				<posibility value='0.18' add='0'/>
+				<multiple value='7' add='1'/>
+			</crit>
+		</special>
+		<attType value='2'/>
+		<bulletType value='3'>
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+	<type name='special'>
+		<type_int value='MD'/>
+		<dis value='120' add='5'/>
+		<speed value='15'/>
+		<type value='MD'/>
+		<att value='180' add='200'/>
+		<attNum value='1'/>
+		<interval value='0.7'/>
+		<name value='魔道学者'/>
+		<special>
+			<crit useLevel='1'>
+				<posibility value='0.2' add='0'/>
+				<multiple value='4' add='0'/>
+			</crit>
+			<reduceGuard useLevel='1'>
+				<effect value='5' add='1'/><!--减少护甲2点,每一极提升一点-->
+				<time value='3' add='0'/><!--持续5秒-->
+			</reduceGuard>
+			<stop useLevel="1"><!--晕眩概率-->
+				<posibility value="0.1" add="0"/><!--25%,每升级一级增加10%-->
+				<time value="1" add="0"/><!--持续时间,每升一级所增加的时间-->
+			</stop>
+		</special>
+		<attType value='0'/>
+		<bulletType value='1'>
+			<bulletAttType value='1'/><!--子弹攻击类型,1:点攻击,2:面攻击(有溅射),3:瞬发-->
+			<disAtt value='0' add='0'/><!--溅射范围-->
+		</bulletType>
+	</type>
+</head>
