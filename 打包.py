@@ -23,7 +23,7 @@ def valid_path(path):
     )
 
 
-items = ["游戏大厅.bat", "launcher.ps1", "games.json", "先读我.txt"]
+items = ["游戏大厅.bat", "游戏大厅.exe", "games.json", "先读我.txt"]
 names = set()
 for game in games:
     for key in ("name", "tag", "color", "desc", "tip", "entry"):
@@ -61,7 +61,7 @@ for name in items:
 
 out = root / "dist"
 out.mkdir(exist_ok=True)
-target = out / "经典Flash游戏厅-0.1-不含播放器.zip"
+target = out / "经典Flash游戏厅-0.2-不含播放器.zip"
 with tempfile.TemporaryDirectory(dir=out) as tmp:
     archive = Path(tmp) / target.name
     with ZipFile(archive, "w", ZIP_DEFLATED, compresslevel=6) as z:

@@ -3,5 +3,6 @@
 *.ps1 text eol=crlf
 *.py text eol=lf
 *.md text eol=lf
+*.exe binary
 *.swf binary
 *.xml -text
