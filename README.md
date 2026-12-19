@@ -1,5 +1,7 @@
 # Flash Games Plus · 经典 Flash 游戏厅
 
+**简体中文** · [English](README.en.md)
+
 把经典 Flash 游戏带回 Windows 桌面，修复离线游玩时遇到的文字、过场和存档问题，再为每款游戏加入适合它的玩法。可以从同一个大厅启动，也可以单独打开一款游戏。
 
 | 游戏 | 这一版加入了什么 | 快速上手 |
@@ -10,14 +12,14 @@
 
 ## 在 Windows 上开始游戏
 
-1. [下载游戏合集 ZIP](https://github.com/chen2001-cxy/Flash-Games-Plus/archive/refs/heads/main.zip)，右键选择「全部解压」，打开里面的 `Flash-Games-Plus-main` 文件夹。**三款游戏共用一个播放器，仓库不附带播放器。**
+1. [下载 Windows 玩家版 v0.2（84.9 MiB）](https://github.com/chen2001-cxy/Flash-Games-Plus/releases/download/v0.2/Flash-Games-Plus-v0.2-Windows.zip)，右键选择「全部解压」，打开里面的 `经典Flash游戏厅` 文件夹。**三款游戏共用一个播放器，玩家包不附带播放器。**
 2. 如果已有能直接打开 SWF 的独立播放器，可跳过下载。否则打开 [Flash 官网的 Windows 独立播放器下载页](https://www.flash.cn/support/debug-downloads)，在 **Windows** 下点击 **「下载Flash Player独立播放器」**。页面标题为「Debug 版下载」，请认准这条选项，避开「内容调试器」、浏览器插件和安装程序。
 3. 把独立播放器放在 `游戏大厅.exe` 旁边，文件名为 `FlashPlayer34_SA.exe` 时大厅会自动识别。双击 **`游戏大厅.exe`**，点击想玩的游戏旁的「开始游戏」。无需安装 Python 或自行编译。
 
 如果播放器名称或存放位置不同，直接在大厅点击「选择播放器」，选中可信的独立播放器 EXE。选好后会启动这款游戏，本次打开的大厅会记住选择。想下次自动识别，可按下图放置文件。Windows 隐藏扩展名时注意避免重复添加 `.exe`。
 
 ```text
-Flash-Games-Plus-main/
+经典Flash游戏厅/
 ├── 游戏大厅.exe
 ├── FlashPlayer34_SA.exe    ← 自行添加一份
 ├── games.json
